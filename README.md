@@ -49,7 +49,7 @@ To run the NERDSS simulations, please find `runjobs.sh` scripts in the directory
 
 ***!!! IMPORTANT !!!*** 
 
-Replace `"<nerdss executable>"` in the line of `cp "<nerdss executable>" ./nerdss` with the compiled NERDSS executable. By default, after compile,  it's in your dowloaded NERDSS folder under `bin/`.
+Replace `"<nerdss executable>"` in the line of `cp "<nerdss executable>" ./nerdss` with the compiled NERDSS executable. By default, after compile,  it's in your dowloaded NERDSS folder: `bin/nerdss`.
 
 
 Project notes and conventions
